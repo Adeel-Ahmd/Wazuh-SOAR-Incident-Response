@@ -1,0 +1,47 @@
+<!-- Custom Wazuh rules for SSH, RDP, and VirusTotal response -->
+
+<group name="local,windows,sshd,">
+  <rule id="100010" level="8">
+    <decoded_as>windows-openssh-failed</decoded_as>
+    <description>Windows OpenSSH: Failed password authentication attempt.</description>
+    <mitre>
+      <id>T1110.001</id>
+    </mitre>
+    <group>authentication_failed,</group>
+  </rule>
+
+  <rule id="100200" level="10" frequency="5" timeframe="120">
+    <if_matched_sid>100010</if_matched_sid>
+    <description>Custom: Windows SSH brute force - 5 failures in 2 mins</description>
+    <mitre>
+      <id>T1110</id>
+    </mitre>
+  </rule>
+</group>
+
+<group name="local,windows,rdp,">
+  <rule id="100300" level="8">
+    <if_sid>60122</if_sid>
+    <description>Windows RDP: Failed logon attempt detected.</description>
+    <mitre>
+      <id>T1110.001</id>
+    </mitre>
+    <group>authentication_failed,</group>
+  </rule>
+
+  <rule id="100400" level="10" frequency="5" timeframe="120">
+    <if_matched_sid>100300</if_matched_sid>
+    <description>Custom: Windows RDP brute force - 5 failures in 2 mins</description>
+    <mitre>
+      <id>T1110</id>
+    </mitre>
+  </rule>
+</group>
+
+<group name="local,windows,malware,">
+  <rule id="100700" level="12">
+    <if_sid>87104,87105</if_sid>
+    <description>Custom: VirusTotal malicious file - for active response trigger</description>
+    <group>malware,</group>
+  </rule>
+</group>
