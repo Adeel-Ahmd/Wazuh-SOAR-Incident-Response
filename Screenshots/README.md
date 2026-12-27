@@ -1,36 +1,25 @@
 # Screenshots and Evidence
 
-This folder is reserved for genuine screenshots captured from the project lab. No demonstration images have been fabricated.
+This folder contains visual evidence extracted from the project thesis. The images are page extracts, not newly captured live screenshots.
 
-## Suggested evidence to add
+## Redacted thesis evidence pack
 
-### 1. Wazuh Dashboard
-- Dashboard showing the Windows endpoint connected/active.
-- Alerts filtered by the custom rule IDs.
+The redacted pack contains these pages:
 
-### 2. SSH brute-force scenario
-- OpenSSH failed-password event.
-- Rule 100010 alert.
-- Rule 100200 threshold alert.
-- Windows firewall/netsh response evidence.
+- Page 13 — Network architecture diagram and detection-rule summary
+- Page 14 — Wazuh server services and Windows agent connection
+- Page 16 — SSH brute-force alerts and firewall response
+- Page 17 — RDP-related failed-logon detection and response
+- Page 18 — RDP firewall response and FIM scenario setup
+- Page 19 — VirusTotal integration and EICAR test-file evidence
+- Page 20 — Malicious-file alert and removal evidence
+- Page 21 — Test cases and results
 
-### 3. RDP brute-force scenario
-- Windows failed-logon event (Event ID 4625 / built-in rule 60122).
-- Rule 100300 alert.
-- Rule 100400 threshold alert.
-- Windows firewall/netsh response evidence.
+Private IPv4 addresses visible in the source thesis have been redacted in the prepared image pack.
 
-### 4. Malicious-file scenario
-- FIM event for a harmless test file in `C:\\SOAR-Test`.
-- VirusTotal-related alert and Rule 100700.
-- Active Response log showing the custom executable's result.
+## Safety and privacy
 
-## Before uploading
-
-- Capture screenshots directly from your own lab.
-- Hide API keys, tokens, passwords, personal usernames and unnecessary private network details.
-- Do not show real malicious files or test against systems you do not own.
-- Use clear filenames, for example `ssh-rule-100200.png` or `fim-test-file.png`.
-- Update `../Results/Test-Results.md` only after confirming the observed result.
-
-Screenshots are evidence of what happened in the lab; a configuration file alone does not prove that a response executed successfully.
+- API keys, tokens and passwords must never be committed.
+- Private IP addresses and personal details should be redacted before publishing.
+- Do not upload real malware samples.
+- These screenshots document the evidence shown in the thesis; they should not be presented as fresh live captures.
