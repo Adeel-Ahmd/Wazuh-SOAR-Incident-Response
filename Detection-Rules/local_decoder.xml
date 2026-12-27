@@ -1,0 +1,6 @@
+<!-- Custom decoder for Windows OpenSSH failed-password events -->
+<decoder name="windows-openssh-failed">
+  <prematch>Failed password for</prematch>
+  <regex>from (\S+) port (\d+)</regex>
+  <order>srcip, srcport</order>
+</decoder>
