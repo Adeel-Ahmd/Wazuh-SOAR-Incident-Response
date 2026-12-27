@@ -1,22 +1,29 @@
 # Test Results
 
-Record the actual outcome of each test after checking the Wazuh Dashboard, endpoint and Active Response logs. Replace the placeholders with observed results; do not mark a test successful without evidence.
+This page tracks the validation of the three incident-response scenarios. Results remain **pending** until they are confirmed in the lab and supported by screenshots or logs.
 
-| Test | Expected observation | Actual result | Evidence |
+| Scenario | Validation step | Expected evidence | Status |
 |---|---|---|---|
-| SSH failed login | Rule 100010 alert | Pending evidence | Add screenshot |
-| SSH brute-force threshold | Rule 100200 after five matching events within 120 seconds | Pending evidence | Add screenshot |
-| SSH firewall response | Configured netsh response runs | Pending evidence | Add screenshot |
-| RDP failed logon | Rule 100300 alert | Pending evidence | Add screenshot |
-| RDP brute-force threshold | Rule 100400 after five matching events within 120 seconds | Pending evidence | Add screenshot |
-| RDP firewall response | Configured netsh response runs | Pending evidence | Add screenshot |
-| FIM test file event | File event for C:\SOAR-Test | Pending evidence | Add screenshot |
-| VirusTotal detection | Relevant VirusTotal alert and Rule 100700 | Pending evidence | Add screenshot |
-| File removal response | remove-threat.exe result in active-responses.log | Pending evidence | Add screenshot |
+| SSH brute force | Generate failed OpenSSH authentication events | Rule 100010 alert | Pending evidence |
+| SSH brute force | Reach five matching failures within 120 seconds | Rule 100200 threshold alert | Pending evidence |
+| SSH response | Verify the configured netsh Active Response | Endpoint firewall/Active Response log evidence | Pending evidence |
+| RDP brute force | Generate Windows failed logon events (Event ID 4625) | Built-in rule 60122 and custom rule 100300 | Pending evidence |
+| RDP brute force | Reach five matching failures within 120 seconds | Rule 100400 threshold alert | Pending evidence |
+| RDP response | Verify the configured netsh Active Response | Endpoint firewall/Active Response log evidence | Pending evidence |
+| File monitoring | Create or modify a harmless file in C:\SOAR-Test | FIM event in Wazuh | Pending evidence |
+| VirusTotal | Use a safe, authorized test procedure to validate integration | VirusTotal-related alert and custom rule 100700 | Pending evidence |
+| File response | Review the custom Active Response execution | Active Response log showing the actual result | Pending evidence |
 
-## Notes
+## Evidence locations
 
-- Run tests only in the controlled lab.
-- Use a harmless test file.
-- Redact IPs, usernames and other private details in screenshots where appropriate.
-- Do not include API keys or tokens in evidence.
+Add genuine, sanitized screenshots to the `Screenshots/` folder. See [Screenshots README](../Screenshots/README.md) for the evidence checklist.
+
+## Test safety and reporting
+
+- Perform tests only on the isolated lab systems you own or are authorized to test.
+- Use harmless test files and controlled test accounts.
+- Confirm firewall behavior before testing; an automatic block can interrupt connectivity.
+- Review the custom file-removal executable before enabling it. Test only with disposable files.
+- Never upload API keys, passwords, tokens, or unnecessary private IP/user details.
+- Do not change a status to **Passed** until the corresponding alert or response has been observed and captured.
+
