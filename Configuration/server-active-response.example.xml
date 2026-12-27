@@ -1,0 +1,31 @@
+<!-- Sanitized reference excerpt. Not a complete ossec.conf. -->
+
+<!-- Built-in Windows netsh response for SSH brute-force correlation. -->
+<active-response>
+  <command>netsh</command>
+  <location>local</location>
+  <rules_id>100200</rules_id>
+  <timeout>600</timeout>
+</active-response>
+
+<!-- Built-in Windows netsh response for RDP brute-force correlation. -->
+<active-response>
+  <command>netsh</command>
+  <location>local</location>
+  <rules_id>100400</rules_id>
+  <timeout>600</timeout>
+</active-response>
+
+<!-- Custom file-removal response for the VirusTotal-related detection rule. -->
+<active-response>
+  <command>remove-threat</command>
+  <location>local</location>
+  <rules_id>100700</rules_id>
+  <timeout>1</timeout>
+</active-response>
+
+<!--
+The corresponding <command> definitions are intentionally not reproduced here.
+Use the exact executable path and command definition from the local installation.
+Do not assume this excerpt alone is a complete or directly deployable configuration.
+-->
