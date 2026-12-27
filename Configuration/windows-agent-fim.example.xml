@@ -1,0 +1,12 @@
+<!-- Sanitized reference excerpt. Not a complete ossec.conf. -->
+
+<syscheck>
+  <!-- Dedicated directory used for the malicious-file demonstration. -->
+  <directories realtime="yes">C:\SOAR-Test</directories>
+</syscheck>
+
+<!--
+The lab agent also collects other Windows event sources.
+This excerpt only documents the dedicated real-time FIM test directory;
+it does not represent the complete Windows agent configuration.
+-->
