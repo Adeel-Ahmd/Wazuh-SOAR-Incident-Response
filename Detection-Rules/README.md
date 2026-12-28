@@ -19,4 +19,3 @@ The custom OpenSSH decoder is named `windows-openssh-failed` and extracts `srcip
 - `local_rules.xml` — sanitized custom rules.
 - `local_decoder.xml` — custom OpenSSH decoder, if maintained separately.
 
-Before committing, check XML validity and remove any sensitive data. Keep Wazuh rule IDs and descriptions consistent with the running lab.
