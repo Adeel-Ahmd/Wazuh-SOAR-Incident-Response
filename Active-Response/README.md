@@ -12,10 +12,9 @@ The project also uses a custom executable named `remove-threat.exe`, developed f
 
 It receives the Wazuh Active Response message through standard input, performs the Active Response `check_keys` exchange, reads the file path from the VirusTotal alert, performs file-type and reparse-point checks, and attempts to remove the file. Execution details are written to the Wazuh Agent Active Response log.
 
-## Files to add
+## Repository files
 
-- Sanitized Active Response configuration excerpts.
-- Python source code for `remove-threat.exe`.
-- Optional build instructions and dependency/version notes.
+- `remove-threat.py` — Python source used to build the custom executable.
+- `Configuration/server-active-response.example.xml` — sanitized server-side Active Response reference.
 
 Do not upload compiled binaries unless you intend to distribute them. Never include API keys, tokens, passwords or other secrets.
