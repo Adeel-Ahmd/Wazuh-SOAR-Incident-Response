@@ -16,7 +16,7 @@ This page tracks the validation of the three incident-response scenarios. Result
 
 ## Evidence locations
 
-Add genuine, sanitized screenshots to the `Screenshots/` folder. See [Screenshots README](../Screenshots/README.md) for the evidence checklist.
+The selected project screenshots are available in the `Screenshots/` folder. See [Screenshots README](../Screenshots/README.md) for descriptions. The table above remains pending until each individual test result is confirmed against the corresponding logs or alert details.
 
 ## Test safety and reporting
 
