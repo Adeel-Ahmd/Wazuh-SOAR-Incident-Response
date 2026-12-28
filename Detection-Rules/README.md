@@ -1,6 +1,6 @@
 # Detection Rules
 
-This folder is intended for sanitized copies of the project's custom Wazuh rules and decoder.
+This folder contains the custom Wazuh rules and decoder used by the project.
 
 ## Custom Rules
 
@@ -14,8 +14,9 @@ This folder is intended for sanitized copies of the project's custom Wazuh rules
 
 The custom OpenSSH decoder is named `windows-openssh-failed` and extracts `srcip` and `srcport` from failed-password messages.
 
-## Files to add
+## Files
 
-- `local_rules.xml` — sanitized custom rules.
-- `local_decoder.xml` — custom OpenSSH decoder, if maintained separately.
+- `local_rules.xml` — custom detection and correlation rules.
+- `local_decoder.xml` — custom decoder for Windows OpenSSH failed-password events.
 
+The XML files are provided as project references. Review paths, rule dependencies and Wazuh version compatibility before applying them to another installation.
