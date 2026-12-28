@@ -32,37 +32,7 @@ The lab uses a single-node Wazuh deployment with the main Wazuh components insta
 
 ### Architecture Diagram
 
-```text
-                 Security Monitoring Lab
-
-             +----------------------------+
-             |       Ubuntu Server        |
-             |                            |
-             |       Wazuh Manager        |
-             |       Wazuh Indexer         |
-             |       Wazuh Dashboard      |
-             +-------------+--------------+
-                           |
-                    Wazuh Agent
-                    Communication
-                           |
-             +-------------+--------------+
-             |                            |
-             |       Windows Endpoint     |
-             |                            |
-             |       Wazuh Agent          |
-             |       Sysmon               |
-             |       OpenSSH Server       |
-             |       Windows Firewall     |
-             |                            |
-             +----------------------------+
-                           |
-                    File Hash Lookup
-                           |
-                    +-------------+
-                    | VirusTotal  |
-                    +-------------+
-```
+![Wazuh SOAR lab network architecture](Screenshots/Architecture.png)
 
 ## 1. SSH Brute Force Detection and Response
 
@@ -82,7 +52,7 @@ When the brute-force detection rule is triggered, Wazuh Active Response executes
 
 The response is intended to block the attacking source IP through Windows Firewall. The configured timeout is 600 seconds.
 
-**Screenshot Placeholder:** Insert the Wazuh SSH brute-force alert and the Windows Firewall blocking evidence here.
+![SSH brute-force detection and Active Response](Screenshots/ssh%20brute%20force.png)
 
 ## 2. RDP Brute Force Detection and Response
 
@@ -101,7 +71,7 @@ Wazuh Active Response uses the configured Windows `netsh.exe` command to apply a
 
 The configured response timeout is 600 seconds.
 
-**Screenshot Placeholder:** Insert the RDP brute-force alert and firewall response evidence here.
+![RDP brute-force detection and Active Response](Screenshots/rdp%20brute%20force.png)
 
 ## 3. Malicious File Detection and Removal
 
@@ -141,7 +111,7 @@ Its main workflow is:
 
 The executable also records execution status and errors for troubleshooting.
 
-**Screenshot Placeholder:** Insert the FIM alert, VirusTotal detection, successful file-removal log and test-directory evidence here.
+![Malicious file detection, Active Response removal and verification](Screenshots/file%20deletion.png)
 
 ## Custom Detection Rules
 
@@ -196,7 +166,9 @@ The main validation points include:
 - Verifying the execution of `remove-threat.exe`.
 - Checking the Active Response log for the removal result.
 
-**Screenshot Placeholder:** Add relevant testing screenshots and final results here.
+### Firewall Response Evidence
+
+![Windows Firewall blocking rule](Screenshots/firewall%20rule.png)
 
 ## Project Limitations
 
