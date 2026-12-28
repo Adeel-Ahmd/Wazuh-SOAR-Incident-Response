@@ -50,6 +50,6 @@ flowchart TB
 
 The lab uses a private network and the Windows Agent communicates with the Wazuh server over TCP port 1514. Actual IP addresses are intentionally not hard-coded in this public architecture document because they can change between networks.
 
-## Screenshot
+## Network Diagram
 
-Add the final network diagram or a screenshot of the lab topology here.
+![Wazuh SOAR lab network architecture](../Screenshots/Architecture.png)
