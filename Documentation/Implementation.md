@@ -91,14 +91,15 @@ Always verify the final server-side and agent-side configuration together before
 
 ## 8. Validation Evidence
 
-Add screenshots showing:
-- Agent connected in the Wazuh Dashboard.
-- SSH failed-authentication alert and correlation alert.
-- Firewall response evidence.
-- RDP failed-logon and correlation alert.
-- FIM event for a test file.
-- VirusTotal alert.
-- remove-threat execution log and file-removal result.
+The repository's `Screenshots/` folder contains the selected visual evidence:
+
+- `Architecture.png` — lab network architecture.
+- `ssh brute force.png` — SSH brute-force alert and Active Response.
+- `firewall rule.png` — Windows Firewall blocking rule.
+- `rdp brute force.png` — RDP brute-force alert and Active Response.
+- `file deletion.png` — EICAR test file, VirusTotal/FIM alert, removal response and post-response folder verification.
+
+See [Screenshots README](../Screenshots/README.md) for the evidence descriptions.
 
 ## 9. Security Considerations
 
