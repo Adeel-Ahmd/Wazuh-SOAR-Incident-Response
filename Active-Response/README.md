@@ -17,4 +17,3 @@ It receives the Wazuh Active Response message through standard input, performs t
 - `remove-threat.py` — Python source used to build the custom executable.
 - `Configuration/server-active-response.example.xml` — sanitized server-side Active Response reference.
 
-Do not upload compiled binaries unless you intend to distribute them. Never include API keys, tokens, passwords or other secrets.
