@@ -56,9 +56,9 @@ The Windows Agent performs real-time FIM monitoring of the dedicated demonstrati
 ## Repository Contents
 
 - `Documentation/`: project explanation, architecture and implementation notes.
-- `Detection-Rules/`: custom rule documentation and, when added, sanitized XML rule files.
-- `Active-Response/`: response component documentation and, when added, sanitized source/configuration.
-- `Architecture/`: network and workflow diagrams.
+- `Detection-Rules/`: custom Wazuh rules, OpenSSH decoder and their documentation.
+- `Active-Response/`: response component documentation and the Python source for the custom file-removal executable.
+- `Architecture/`: reserved for additional architecture or workflow diagrams; the current network diagram is in `Screenshots/`.
 - `Screenshots/`: screenshots used as implementation and testing evidence.
 - `Results/`: test cases and observed results.
 
